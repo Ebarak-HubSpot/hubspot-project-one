@@ -1,0 +1,7 @@
+# Ignore HubSpot Config (Contains API Keys)
+hubspot.config.yml
+
+# Ignore Google Drive temporary files
+Icon?
+.DS_Store
+Thumbs.db
